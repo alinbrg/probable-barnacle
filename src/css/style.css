@@ -7,14 +7,105 @@ img {
 	max-width: 100%;
 }
 
+body {
+	padding-top: 40px;
+}
 header {
+	background-color: lightcoral;
+	padding: 10px;
+
+	position: fixed;
+	top: 0;
+	left: 0;
+	right: 0;
+
+	z-index: 1000;
+
+	li,
+	nav {
+		display: inline-block;
+	}
+
+	transition: all 3s ease;
+
+	&:hover {
+		background-color: aquamarine;
+	}
 }
 ul {
 	list-style: none;
 }
 
+section {
+	padding: 20px;
+	background-color: aqua;
+}
+
+#hero {
+	background-color: blue;
+	background-image: url("../imgs/2.jpg");
+	background-position: top right;
+	background-size: contain;
+	/* background-repeat: no-repeat; */
+	background-blend-mode: difference;
+	min-height: 200px;
+	color: white;
+	h1 {
+		position: sticky;
+		top: 40px;
+	}
+}
+
+.about {
+	position: relative;
+
+	h2 {
+		background-color: red;
+		color: white;
+		padding: 10px;
+
+		position: absolute;
+		top: 50px;
+		right: 50px;
+
+		animation: fadeIn 1s ease infinite;
+	}
+	p {
+		background-color: blue;
+		color: white;
+		padding: 10px;
+
+		position: absolute;
+		bottom: 50px;
+		right: 5%;
+		width: 90%;
+
+		animation: pulse 2s ease-in-out infinite;
+	}
+}
 /* this is header styles */
 
 /* this is about styles */
 
 /* this is footer styles */
+
+@keyframes fadeIn {
+	from {
+		opacity: 0;
+	}
+	to {
+		opacity: 1;
+	}
+}
+
+@keyframes pulse {
+	0% {
+		transform: scale(1);
+	}
+	50% {
+		transform: scale(1.1);
+	}
+	100% {
+		transform: scale(1);
+	}
+}
